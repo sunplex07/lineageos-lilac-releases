@@ -1,5 +1,20 @@
 [
   {
+    "datetime": 1794797332,
+    "version": "23.2",
+    "type": "unofficial",
+    "files": [
+      {
+        "filename": "lineage-23.2-20261116-UNOFFICIAL-lilac.zip",
+        "sha256": "b484442e63828734105b6a342eb0d93835bccc452b9cf6b8f616d9e3e49066f6",
+        "size": 1143581402,
+        "url": "https://github.com/sunplex07/lineageos-lilac-releases/releases/download/lineage-23.2-20261116/lineage-23.2-20261116-UNOFFICIAL-lilac.zip",
+        "os_sdk_level": 36,
+        "os_patch_level": "2026-08-01"
+      }
+    ]
+  },
+  {
     "datetime": 1792382708,
     "version": "23.2",
     "type": "unofficial",
