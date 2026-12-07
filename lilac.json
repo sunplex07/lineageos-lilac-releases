@@ -1,26 +1,26 @@
 [
   {
-    "datetime": 1796578016,
+    "datetime": 1796595200,
     "version": "23.2",
     "type": "unofficial",
     "files": [
       {
-        "filename": "lineage-23.2-20261206-UNOFFICIAL-KSU-lilac.zip",
+        "filename": "lineage-23.2-20261206-r2-UNOFFICIAL-KSU-lilac.zip",
         "variant": "ksu",
-        "datetime": 1796578016,
-        "sha256": "a4523c281b340d931f94669091a506c9a41e78f977085051f2617c3b44c2cc22",
-        "size": 1166083269,
-        "url": "https://github.com/sunplex07/lineageos-lilac-releases/releases/download/lineage-23.2-20261206/lineage-23.2-20261206-UNOFFICIAL-KSU-lilac.zip",
+        "datetime": 1796595200,
+        "sha256": "199c04618f26b0dc366de7c6ad08f3390d00c554e1696185b41ebb3e758bc94d",
+        "size": 1181973904,
+        "url": "https://github.com/sunplex07/lineageos-lilac-releases/releases/download/lineage-23.2-20261206-r2/lineage-23.2-20261206-r2-UNOFFICIAL-KSU-lilac.zip",
         "os_sdk_level": 36,
         "os_patch_level": "2026-08-01"
       },
       {
-        "filename": "lineage-23.2-20261206-UNOFFICIAL-lilac.zip",
+        "filename": "lineage-23.2-20261206-r2-UNOFFICIAL-lilac.zip",
         "variant": "standard",
-        "datetime": 1796578016,
-        "sha256": "924c8bf195d3438fef97ad80b9a848b5bb6f358a8b7b792147629d8c2f545982",
-        "size": 1165847767,
-        "url": "https://github.com/sunplex07/lineageos-lilac-releases/releases/download/lineage-23.2-20261206/lineage-23.2-20261206-UNOFFICIAL-lilac.zip",
+        "datetime": 1796595200,
+        "sha256": "4272cf37edee01caefc048031f3cef1bc56521b2e0ab13d37c82a333e883a9e9",
+        "size": 1181731827,
+        "url": "https://github.com/sunplex07/lineageos-lilac-releases/releases/download/lineage-23.2-20261206-r2/lineage-23.2-20261206-r2-UNOFFICIAL-lilac.zip",
         "os_sdk_level": 36,
         "os_patch_level": "2026-08-01"
       }
